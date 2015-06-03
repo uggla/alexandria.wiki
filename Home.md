@@ -17,8 +17,10 @@ Alexandria (Refer to the Great Library of Alexandria) is an “inventory as a se
 - Alexandria-CLI will give the opportunity to operator to manage the services thanks to a command line python client. (v1)
 - Alexandria-UI is a custom code for an integration with horizon, the OpenStack dashboard.  (v2)
 
-![](images/archi.png) 
+[[ /images/archi.png ]]
 
+
+[[ /images/archi2.png ]]
  
 
 ### Alexandria-core
@@ -40,7 +42,7 @@ Alexandria-inventory will gather “Redfish DMTF” file on a regular basis, and
 Alexandria-deploy will be used obviously to…. deploy some operating system on top of servers.
 Alexandria-deploy will use some drivers to handle the hardware lifecycle management: Alexandria.ironic, Alexandria.mondorescue, etc.
 
- 
+[[ /images/design.png ]] 
 
 ### Alexandria-API j’suis fatigue, TBC demain !
 ### Alexandria-CLI idem !!
