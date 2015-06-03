@@ -13,7 +13,7 @@ Alexandria (Refer to the Great Library of Alexandria) is an “inventory as a se
 - Alexandria-core will be the orchestrator, it will make all the appropriate call to the sub components and will manage wisely the results. (v1)
 - Alexandria-inventory will handle the HW discovery and will update the CMDB (v1)
 - Alexandria-deploy will allow a datacenter operator to deploy an operating system on top of a baremetal server (v1)
-- -API will offer a complete restful service to manage Alexandria remotely. (v1)  This component will be used to act as a service endpoint within keystone. (v2)
+- API will offer a complete restful service to manage Alexandria remotely. (v1)  This component will be used to act as a service endpoint within keystone. (v2)
 - Alexandria-CLI will give the opportunity to operator to manage the services thanks to a command line python client. (v1)
 - Alexandria-UI is a custom code for an integration with horizon, the OpenStack dashboard.  (v2)
 
