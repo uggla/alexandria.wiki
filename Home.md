@@ -17,7 +17,7 @@ Alexandria (Refer to the Great Library of Alexandria) is an “inventory as a se
 - Alexandria-CLI will give the opportunity to operator to manage the services thanks to a command line python client. (v1)
 - Alexandria-UI is a custom code for an integration with horizon, the OpenStack dashboard.  (v2)
 
-![](/images/archi.png) 
+![](images/archi.png) 
 
  
 
