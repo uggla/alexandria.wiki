@@ -50,5 +50,6 @@ Alexandria-deploy will use some drivers to handle the hardware lifecycle managem
 
 ### References :
 [1] Combodo’s ITOP : http://www.combodo.com/
+
 [2] Redfish standard : http://dmtf.org/standards/redfish
 
