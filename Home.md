@@ -37,6 +37,23 @@ The CMDB.ITOP driver will transcode a complete “Alexandria JSON” datacenter 
 The HW.redfish driver will transcode a complete “Redfish DMTF” CI file to a  “Alexandria JSON” CI file.
 Alexandria-inventory will gather “Redfish DMTF” file on a regular basis, and will update the CMDB if needed (md5sum check between the old/new DMTF file to detect changes)
 
+The “Alexandria JSON” structure v1 is the following:
+{
+"Id": "DataCenter", 
+"Name": "Data Center", 
+"AlexandriaVersion": "1.0", 
+"Links": { 
+    "Systems": { 
+        "Chassis": { 
+            "Managers": { 
+   "RowofRack": {
+       "Rack": 
+...
+TO BE WRITTEN and VALIDATED
+}
+
+The idea is to be able to address full DCs in a single structure (v1 focusses on cthe compute part, while further version will add storage and network). A DC can contain Rows of Racks, Racks, Systems, Chassis. A Rows of Rack can contain only Racks. A Rack can contain Systems and Chassis. A Chassis can contain Systems. All may have a Manager.
+
 ### Alexandria-deploy
 
 Alexandria-deploy will be used obviously to…. deploy some operating system on top of servers.
