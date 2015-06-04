@@ -61,11 +61,10 @@ Alexandria-deploy will use some drivers to handle the hardware lifecycle managem
 
 [[ /images/design.png ]] 
 
-### Alexandria-API j’suis fatigue, TBC demain !
-### Alexandria-CLI idem !!
-### Alexandria-GUI idem !!
-
-### Use cases
+### Alexandria-API - TBD
+### Alexandria-CLI - TBD
+### Alexandria-GUI - TBD
+### Use cases - TBD
 
 ### References :
 [1] Combodo’s ITOP : http://www.combodo.com/
