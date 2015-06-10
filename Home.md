@@ -3,10 +3,10 @@
 Alexandria (Refer to the Great Library of Alexandria) is an “inventory as a service” project that will be written in python. Alexandria will help datacenter team to maintain automatically a CMDB. 
 
 ## To do so, Alexandria will need :
-- A CMDB (ITOP [1] for v1)
+- A CMDB (ITOP [1] for v1).
 - A Layer3 connectivity to the management interfaces of your servers (compatible with redfish standard for v1 [2], ipmi and iLO later).
-- The python-redfish library
-- A lot of beer and pizzas
+- The python-redfish library.
+- A lot of beer and pizzas.
 
 ## Alexandria will be divided on several sub projects :
 
