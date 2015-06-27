@@ -61,6 +61,8 @@ Alexandria-deploy will use some drivers to handle the hardware lifecycle managem
 
 [[ /images/design.png ]] 
 
+[[ /images/design2.png ]] 
+
 ### Alexandria-API - TBD
 ### Alexandria-CLI - TBD
 ### Alexandria-GUI - TBD
